@@ -1,0 +1,33 @@
+import express from 'express';
+import { getAdminDashboard, getAdminResource } from '../controllers/workspaceController.js';
+import { getAdminCustomerById, getAdminCustomers, updateAdminCustomer } from '../controllers/adminCustomerController.js';
+import { getAdminReviewById, getAdminReviewFilters, getAdminReviews } from '../controllers/adminReviewController.js';
+import { getAdminBookingById, getAdminBookings, updateAdminBookingStatus } from '../controllers/adminBookingController.js';
+import { createAdminDestination, deleteAdminDestination, getAdminDestinations, updateAdminDestination } from '../controllers/adminDestinationController.js';
+import { createAdminTour, deleteAdminTour, getAdminTours, getTourLookups, updateAdminTour } from '../controllers/adminTourController.js';
+import { authenticate, authorizeRoles } from '../middleware/authMiddleware.js';
+
+const router = express.Router();
+router.use(authenticate, authorizeRoles('Admin'));
+router.get('/dashboard', getAdminDashboard);
+router.get('/destinations', getAdminDestinations);
+router.post('/destinations', createAdminDestination);
+router.put('/destinations/:destId', updateAdminDestination);
+router.delete('/destinations/:destId', deleteAdminDestination);
+router.get('/bookings', getAdminBookings);
+router.get('/bookings/:bookingId', getAdminBookingById);
+router.patch('/bookings/:bookingId/status', updateAdminBookingStatus);
+router.get('/customers', getAdminCustomers);
+router.get('/customers/:customerId', getAdminCustomerById);
+router.put('/customers/:customerId', updateAdminCustomer);
+router.get('/reviews', getAdminReviews);
+router.get('/reviews/filters', getAdminReviewFilters);
+router.get('/reviews/:reviewId', getAdminReviewById);
+router.get('/tours', getAdminTours);
+router.get('/tour-lookups', getTourLookups);
+router.post('/tours', createAdminTour);
+router.put('/tours/:tourId', updateAdminTour);
+router.delete('/tours/:tourId', deleteAdminTour);
+router.get('/:resource', getAdminResource);
+
+export default router;
