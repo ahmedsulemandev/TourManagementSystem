@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link, NavLink, Outlet } from 'react-router-dom';
-import { ArrowUpRight, CalendarDays, LayoutDashboard, LogOut, Map, Menu, Mountain, Star, Users, X } from 'lucide-react';
+import { ArrowUpRight, CalendarDays, CreditCard, LayoutDashboard, LogOut, Map, Menu, Mountain, Star, Users, X } from 'lucide-react';
 import { useAuth } from '../context/useAuth';
 
 const adminNavigation = [
@@ -8,6 +8,7 @@ const adminNavigation = [
   { label: 'Tours', to: '/admin/tours', icon: Mountain },
   { label: 'Destinations', to: '/admin/destinations', icon: Map },
   { label: 'Bookings', to: '/admin/bookings', icon: CalendarDays },
+  { label: 'Payments', to: '/admin/payments', icon: CreditCard },
   { label: 'Customers', to: '/admin/customers', icon: Users },
   { label: 'Reviews', to: '/admin/reviews', icon: Star },
 ];

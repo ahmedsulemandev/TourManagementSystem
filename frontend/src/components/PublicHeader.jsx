@@ -46,6 +46,7 @@ export default function PublicHeader() {
               {user.role === 'Customer' && <Link className="public-my-bookings" to="/profile" onClick={closeMenu}>Profile</Link>}
               {user.role === 'Customer' && <Link className="public-my-bookings" to="/my-bookings" onClick={closeMenu}>My bookings</Link>}
               {user.role === 'Customer' && <Link className="public-my-bookings" to="/my-reviews" onClick={closeMenu}>My reviews</Link>}
+              {user.role === 'Customer' && <Link className="public-my-bookings" to="/payment-history" onClick={closeMenu}>Payment history</Link>}
               {user.role === 'Admin' && <Link className="public-my-bookings" to="/admin/dashboard" onClick={closeMenu}>Admin workspace</Link>}
               {user.role === 'Staff' && <Link className="public-my-bookings" to="/staff/dashboard" onClick={closeMenu}>Staff workspace</Link>}
               <button className="public-signout" type="button" onClick={() => { logout(); closeMenu(); }}>Sign out</button>

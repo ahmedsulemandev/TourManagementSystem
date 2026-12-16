@@ -10,6 +10,7 @@ import profileRoutes from './routes/profileRoutes.js';
 import customerReviewRoutes from './routes/customerReviewRoutes.js';
 import adminRoutes from './routes/adminRoutes.js';
 import staffRoutes from './routes/staffRoutes.js';
+import customerPaymentRoutes from './routes/customerPaymentRoutes.js';
 import { authenticate } from './middleware/authMiddleware.js';
 import { apiNotFound, errorHandler } from './middleware/errorMiddleware.js';
 import { validateJwtExpiresIn } from './utils/auth.js';
@@ -48,6 +49,7 @@ app.use('/api', publicTourRoutes);
 app.use('/api/bookings', bookingRoutes);
 app.use('/api/profile', profileRoutes);
 app.use('/api/reviews', customerReviewRoutes);
+app.use('/api/customer', customerPaymentRoutes);
 app.use('/api/admin', adminRoutes);
 app.use('/api/staff', staffRoutes);
 app.get('/api/auth/me', authenticate, (req, res) => {
