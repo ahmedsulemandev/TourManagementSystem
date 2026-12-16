@@ -5,6 +5,7 @@ import { getAdminReviewById, getAdminReviewFilters, getAdminReviews } from '../c
 import { getAdminBookingById, getAdminBookings, updateAdminBookingStatus } from '../controllers/adminBookingController.js';
 import { createAdminDestination, deleteAdminDestination, getAdminDestinations, updateAdminDestination } from '../controllers/adminDestinationController.js';
 import { createAdminTour, deleteAdminTour, getAdminTours, getTourLookups, updateAdminTour } from '../controllers/adminTourController.js';
+import { createAdminPayment, deleteAdminPayment, getAdminPayments, updateAdminPayment } from '../controllers/adminPaymentController.js';
 import { authenticate, authorizeRoles } from '../middleware/authMiddleware.js';
 
 const router = express.Router();
@@ -17,6 +18,10 @@ router.delete('/destinations/:destId', deleteAdminDestination);
 router.get('/bookings', getAdminBookings);
 router.get('/bookings/:bookingId', getAdminBookingById);
 router.patch('/bookings/:bookingId/status', updateAdminBookingStatus);
+router.get('/payments', getAdminPayments);
+router.post('/payments', createAdminPayment);
+router.put('/payments/:id', updateAdminPayment);
+router.delete('/payments/:id', deleteAdminPayment);
 router.get('/customers', getAdminCustomers);
 router.get('/customers/:customerId', getAdminCustomerById);
 router.put('/customers/:customerId', updateAdminCustomer);

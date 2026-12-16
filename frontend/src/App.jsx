@@ -17,6 +17,8 @@ import AdminDestinationsPage from './pages/AdminDestinationsPage';
 import AdminBookingsPage from './pages/AdminBookingsPage';
 import AdminCustomersPage from './pages/AdminCustomersPage';
 import AdminReviewsPage from './pages/AdminReviewsPage';
+import AdminPaymentsPage from './pages/AdminPaymentsPage';
+import CustomerPaymentHistoryPage from './pages/CustomerPaymentHistoryPage';
 import StaffBookingsPage from './pages/StaffBookingsPage';
 import StaffReviewsPage from './pages/StaffReviewsPage';
 import { AdminLayout, StaffLayout } from './components/WorkspaceLayout';
@@ -33,6 +35,7 @@ function AppRoutes() {
       <Route path="/my-bookings" element={<ProtectedRoute requiredRole="Customer"><MyBookingsPage /></ProtectedRoute>} />
       <Route path="/profile" element={<ProtectedRoute requiredRole="Customer"><ProfilePage /></ProtectedRoute>} />
       <Route path="/my-reviews" element={<ProtectedRoute requiredRole="Customer"><MyReviewsPage /></ProtectedRoute>} />
+      <Route path="/payment-history" element={<ProtectedRoute requiredRole="Customer"><CustomerPaymentHistoryPage /></ProtectedRoute>} />
       <Route path="/admin" element={<ProtectedRoute requiredRole="Admin"><AdminLayout /></ProtectedRoute>}>
         <Route index element={<Navigate to="dashboard" replace />} />
         <Route path="dashboard" element={<AdminDashboardPage />} />
@@ -41,6 +44,7 @@ function AppRoutes() {
         <Route path="bookings" element={<AdminBookingsPage />} />
         <Route path="customers" element={<AdminCustomersPage />} />
         <Route path="reviews" element={<AdminReviewsPage />} />
+        <Route path="payments" element={<AdminPaymentsPage />} />
       </Route>
       <Route path="/staff" element={<ProtectedRoute requiredRole="Staff"><StaffLayout /></ProtectedRoute>}>
         <Route index element={<Navigate to="dashboard" replace />} />
