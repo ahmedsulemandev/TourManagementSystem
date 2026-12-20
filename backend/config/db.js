@@ -17,8 +17,12 @@ const db = mysql.createPool({
   user: process.env.DB_USER,
   password: process.env.DB_PASSWORD,
   database: process.env.DB_NAME,
+  // Railway's private network uses an encrypted WireGuard tunnel. Allow the
+  // MySQL 9 caching_sha2_password key exchange only for that private hostname.
+  allowPublicKeyRetrieval: String(process.env.DB_HOST || '').endsWith('.railway.internal'),
   waitForConnections: true,
   connectionLimit: 10
 });
 
 export default db;
+
