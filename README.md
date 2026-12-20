@@ -1,9 +1,12 @@
-
 # MountainMate — Tour Management System
+
+<p align="center">
+  <img src="screenshots/homepage.png" alt="MountainMate Homepage" width="100%">
+</p>
 
 **Discover the Beauty of Pakistan.**
 
-MountainMate is a full-stack Tour Management System developed to simplify travel planning and tour operations. It provides a centralized platform for customers to explore tours and destinations, make bookings, manage their profiles, and view payment history.
+MountainMate is a full-stack Tour Management System developed to simplify travel planning and tour operations. It provides a centralized platform where customers can explore tours and destinations, make bookings, manage their profiles, and view payment history.
 
 The system also provides dedicated dashboards for administrators and staff to manage different aspects of tour operations.
 
@@ -78,16 +81,34 @@ The database setup script is maintained in:
 - Environment variables for sensitive configuration.
 - Rate limiting for authentication requests.
 
+## Application Screenshots
+
+### Tours Page
+
+![MountainMate Tours](screenshots/tours.png)
+
+### Customer Bookings
+
+![Customer Bookings](screenshots/customerBookings.png)
+
+### Admin Dashboard
+
+![Admin Dashboard](screenshots/adminDashboard.png)
+
+### Admin Payments
+
+![Admin Payments](screenshots/adminPayments.png)
+
 ## Project Structure
 
 ```text
 MountainMate/
-│
 ├── backend/       # Express.js backend and REST APIs
 ├── frontend/      # React frontend application
 ├── database/      # MySQL database script
-├── README.md      # Project documentation
-└── .gitignore     # Git ignored files
+├── screenshots/   # Application screenshots
+├── README.md
+└── .gitignore
 ```
 
 ## Project Information
@@ -105,23 +126,3 @@ MountainMate/
 ---
 
 *MountainMate — Discover the Beauty of Pakistan.*
-
-## Application Screenshots
-
-### Homepage
-![MountainMate Homepage](screenshots/homepage.png)
-
-### Tours
-![Tours Page](screenshots/tours.png)
-
-### Tour Details
-![Tour Details](screenshots/tour-details.png)
-
-### Customer Bookings
-![Customer Bookings](screenshots/customer-bookings.png)
-
-### Admin Dashboard
-![Admin Dashboard](screenshots/admin-dashboard.png)
-
-### Admin Payments
-![Admin Payments](screenshots/admin-payments.png)
