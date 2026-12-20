@@ -105,3 +105,23 @@ MountainMate/
 ---
 
 *MountainMate — Discover the Beauty of Pakistan.*
+
+## Application Screenshots
+
+### Homepage
+![MountainMate Homepage](screenshots/homepage.png)
+
+### Tours
+![Tours Page](screenshots/tours.png)
+
+### Tour Details
+![Tour Details](screenshots/tour-details.png)
+
+### Customer Bookings
+![Customer Bookings](screenshots/customer-bookings.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
+### Admin Payments
+![Admin Payments](screenshots/admin-payments.png)
