@@ -39,7 +39,7 @@ export default function HomePage() {
 
       <footer className="public-footer">
         <a className="public-footer__brand" href="#home">Mountain<span>Mate</span></a>
-        <span>Thoughtful journeys across Pakistan.</span>
+        <span>Thoughtful journeys across Pakistan. | CD Test 2026</span>
         <a href="#home">Back to top ↑</a>
       </footer>
     </main>
